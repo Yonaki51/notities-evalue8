@@ -1,0 +1,28 @@
+- De mogelijkheid om een vervolgmail te sturen zonder een nieuwe freshdesk ticket aan te maken. (ticketid hangen aan een mail?)
+	- freshdesk ticket-ID optioneel maken
+- emailtemplate voor reminder mails. Deze op bepaalde tijden versturen?
+- Snippets opdelen.
+	- ze staan nu in één bestand. Dat kan wel, maar misschien moet er ook een categorie toegevoegd worden voor wie de snippets bedoelt is.
+- **Mails versturen lukt op het moment nog niet. Dit heeft prioriteit.**
+	- Misschien op een manier de API key van freshdesk dynamisch zichzelf laten aanpassen?
+- fase 2 aanpassen
+- [x] Integratieleveranciers weghalen
+- ordernummer toevoegen aan planboard
+	- mogelijkheid om te zoeken op ordernummer
+- bij Label moet ook Corilus komen, mogelijk later ook andere WL partners
+- [x] Installatie door eValue8 is Ja/Nee. Wanneer ja, dan moet pas dropdown met installatiebedrijven komen.
+- Bij internetproviders hoor je ook een e-mailadres op te kunnen geven
+- Tellen hoeveel setup’s er zijn. Deze waarde willen we namelijk gebruiken bij het aanvragen van IP’s bij de internetprovider. Welke setup heeft namelijk een IP nodig.
+- emailsjablonen doorlopen en overbodige templates weghalen.
+- #### nieuwe snippets toevoegen
+	- Data punt bekend
+	- Netwerk punt bekend
+	- IP gegevens bekend
+	- DS inrichting vragen
+	- QM inrichting vragen
+	- DS kick-off hulp
+	- QM kick-off hulp
+	- Integratie: Aansluitverklaring naar klant (per integratiepartners heb je andere snippets)
+	- Integratie: Afgerond, wat klant zelf nog moet doen (per integratiepartners heb je andere snippets)
+
+
